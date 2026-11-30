@@ -271,3 +271,28 @@ from_date,to_date,change_type,old_name,new_name,old_state,new_state,confidence
 2026-11-16,2026-11-23,POSSIBLE_MOVE,English - Joliet IL (USA),English - Joliet IL (USA),IL,IL,medium
 2026-11-16,2026-11-23,POSSIBLE_MOVE,Southside Spanish - Nampa ID (USA),Southside Spanish - Nampa ID (USA),ID,ID,medium
 2026-11-16,2026-11-23,POSSIBLE_RENAME,"Barreales, Chih.","Puente Tornillo Guadalupe-Barreales, Chih.",,,medium
+2026-11-23,2026-11-30,NO_LONGER_OBSERVED,"El Tule(8268), Chih.",,,,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Flowing Wells - Tucson AZ (USA),Flowing Wells - Tucson AZ (USA),AZ,AZ,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,East - Bloomington IL (USA),East - Bloomington IL (USA),IL,IL,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Garrity Spanish - Nampa ID (USA),Garrity Spanish - Nampa ID (USA),ID,ID,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Foxwood - Spring TX (USA),Foxwood - Spring TX (USA),TX,TX,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,East - Nampa ID (USA),East - Nampa ID (USA),ID,ID,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Mountain View - Tucson AZ (USA),Mountain View - Tucson AZ (USA),AZ,AZ,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Spring Creek - Spring TX (USA),Spring Creek - Spring TX (USA),TX,TX,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,English - Shelbyville KY (USA),English - Shelbyville KY (USA),KY,KY,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,"Arroyo-San Miguel de Cruces, Dgo.","Arroyo-San Miguel de Cruces, Dgo.",,,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Jardines Spanish - Spring TX (USA),Jardines Spanish - Spring TX (USA),TX,TX,medium
+2026-11-23,2026-11-30,POSSIBLE_RENAME,"La Zacatecana, Tamps.","La Zacatecana(30320), Tamps.",,,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,"Oeste-Ciudad Juárez, Dgo.","Oeste-Ciudad Juárez, Dgo.",,,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,La Isla Spanish - Port Arthur TX (USA),La Isla Spanish - Port Arthur TX (USA),TX,TX,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,"Cumbres de la Presa-Ensenada, B.C.","Cumbres de la Presa-Ensenada, B.C.",,II,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Spanish - Bloomington IL (USA),Spanish - Bloomington IL (USA),IL,IL,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Murphysboro - IL (USA),Murphysboro - IL (USA),IL,IL,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Southside Spanish - Nampa ID (USA),Southside Spanish - Nampa ID (USA),ID,ID,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,North - Port Arthur TX (USA),North - Port Arthur TX (USA),TX,TX,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,"Granjas-Ciudad Juárez, Dgo.","Granjas-Ciudad Juárez, Dgo.",,,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,North Vista Spanish - Houston TX (USA),North Vista Spanish - Houston TX (USA),TX,TX,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Memorial Spanish - Port Arthur TX (USA),Memorial Spanish - Port Arthur TX (USA),TX,TX,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,Spanish - Shelbyville KY (USA),Spanish - Shelbyville KY (USA),KY,KY,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,South - Port Arthur TX (USA),South - Port Arthur TX (USA),TX,TX,medium
+2026-11-23,2026-11-30,POSSIBLE_MOVE,West - Bloomington IL (USA),West - Bloomington IL (USA),IL,IL,medium
