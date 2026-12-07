@@ -296,3 +296,46 @@ from_date,to_date,change_type,old_name,new_name,old_state,new_state,confidence
 2026-11-23,2026-11-30,POSSIBLE_MOVE,Spanish - Shelbyville KY (USA),Spanish - Shelbyville KY (USA),KY,KY,medium
 2026-11-23,2026-11-30,POSSIBLE_MOVE,South - Port Arthur TX (USA),South - Port Arthur TX (USA),TX,TX,medium
 2026-11-23,2026-11-30,POSSIBLE_MOVE,West - Bloomington IL (USA),West - Bloomington IL (USA),IL,IL,medium
+2026-11-30,2026-12-07,NEW,,Ashton Glen Spanish - Manassas VA (USA),,VA,high
+2026-11-30,2026-12-07,NEW,,Foothills Spanish - Yuma AZ (USA),,AZ,high
+2026-11-30,2026-12-07,NO_LONGER_OBSERVED,West Spanish - Lubbock TX (USA),,TX,,medium
+2026-11-30,2026-12-07,NO_LONGER_OBSERVED,Olivehurst - CA (USA),,CA,,medium
+2026-11-30,2026-12-07,NO_LONGER_OBSERVED,View Park - Los Angeles CA (USA),,CA,,medium
+2026-11-30,2026-12-07,NO_LONGER_OBSERVED,Vernon Spanish - Los Angeles CA (USA),,CA,,medium
+2026-11-30,2026-12-07,NO_LONGER_OBSERVED,North - Inglewood CA (USA),,CA,,medium
+2026-11-30,2026-12-07,NO_LONGER_OBSERVED,East - Inglewood CA (USA),,CA,,medium
+2026-11-30,2026-12-07,NO_LONGER_OBSERVED,Sign Language - Memphis TN (USA),,TN,,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Liverpool - NY (USA),Liverpool - NY (USA),NY,NY,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Spanish - Ruidoso NM (USA),Spanish - Ruidoso NM (USA),NM,NM,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Central English - Seattle WA (USA),Central English - Seattle WA (USA),WA,WA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,"Las Lomitas-Ensenada, B.C.","Las Lomitas-Ensenada, B.C.",,II,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Lomita Spanish - Wilmington CA (USA),Lomita Spanish - Wilmington CA (USA),CA,CA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Marconi Tagalog - Sacramento CA (USA),Marconi Tagalog - Sacramento CA (USA),CA,CA,medium
+2026-11-30,2026-12-07,POSSIBLE_RENAME,"West, Bradford, ON","Middletown, Bradford, ON",,,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Mozart Park Spanish - Chicago IL (USA),Mozart Park Spanish - Chicago IL (USA),IL,IL,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,North - Sacramento CA (USA),North - Sacramento CA (USA),CA,CA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,"Diez de Mayo-Guamúchil, Sin.","Diez de Mayo-Guamúchil, Sin.",,,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,North - Inverness FL (USA),North - Inverness FL (USA),FL,FL,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Spanish - Lemoore CA (USA),Spanish - Lemoore CA (USA),CA,CA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,West Spanish - Wilmington CA (USA),West Spanish - Wilmington CA (USA),CA,CA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Ravenna Park - Seattle WA (USA),Ravenna Park - Seattle WA (USA),WA,WA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,"Villas del Sol-Ensenada, B.C.","Villas del Sol-Ensenada, B.C.",,II,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Paradise - Pineville LA (USA),Paradise - Pineville LA (USA),LA,LA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Five Points Myanmar - Indianapolis IN (USA),Five Points Myanmar - Indianapolis IN (USA),IN,IN,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,West Division - Chicago IL (USA),West Division - Chicago IL (USA),IL,IL,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Little Havana Spanish - Miami FL (USA),Little Havana Spanish - Miami FL (USA),FL,FL,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Kodiak - AK (USA),Kodiak - AK (USA),AK,AK,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Tioga - Ball LA (USA),Tioga - Ball LA (USA),LA,LA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,English - Lemoore CA (USA),English - Lemoore CA (USA),CA,CA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,La Punta Spanish - Miami FL (USA),La Punta Spanish - Miami FL (USA),FL,FL,medium
+2026-11-30,2026-12-07,POSSIBLE_RENAME,"Canal-Puerto San Carlos, B.C.S.","Canal(86942)-Puerto San Carlos, B.C.S.",,,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,West Haitian Creole - Worcester MA (USA),West Haitian Creole - Worcester MA (USA),MA,MA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,South - Inverness FL (USA),South - Inverness FL (USA),FL,FL,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Five Points - Indianapolis IN (USA),Five Points - Indianapolis IN (USA),IN,IN,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,English - Ruidoso NM (USA),English - Ruidoso NM (USA),NM,NM,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Spanish - Hernando FL (USA),Spanish - Hernando FL (USA),FL,FL,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,West English - Chicago IL (USA),West English - Chicago IL (USA),IL,IL,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Carol Park Spanish - Miami Gardens FL (USA),Carol Park Spanish - Miami Gardens FL (USA),FL,FL,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,North Syracuse - NY (USA),North Syracuse - NY (USA),NY,NY,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Averill Park - San Pedro CA (USA),Averill Park - San Pedro CA (USA),CA,CA,medium
+2026-11-30,2026-12-07,POSSIBLE_MOVE,Twentynine Palms - CA (USA),Twentynine Palms - CA (USA),CA,CA,medium

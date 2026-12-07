@@ -1,15 +1,15 @@
 {
-  "captured_at": "2026-11-30T22:23:17.728976+00:00",
-  "total_records": 14159,
-  "us_records": 14157,
+  "captured_at": "2026-12-07T22:53:12.639336+00:00",
+  "total_records": 14154,
+  "us_records": 14152,
   "country_counts": {
-    "US": 14157,
+    "US": 14152,
     "Uncertain": 2
   },
   "confidence_counts": {
-    "medium": 14157,
+    "medium": 14152,
     "low": 2
   },
-  "unique_congregations": 14159,
-  "unique_locations": 6471
+  "unique_congregations": 14154,
+  "unique_locations": 6472
 }
