@@ -339,3 +339,33 @@ from_date,to_date,change_type,old_name,new_name,old_state,new_state,confidence
 2026-11-30,2026-12-07,POSSIBLE_MOVE,North Syracuse - NY (USA),North Syracuse - NY (USA),NY,NY,medium
 2026-11-30,2026-12-07,POSSIBLE_MOVE,Averill Park - San Pedro CA (USA),Averill Park - San Pedro CA (USA),CA,CA,medium
 2026-11-30,2026-12-07,POSSIBLE_MOVE,Twentynine Palms - CA (USA),Twentynine Palms - CA (USA),CA,CA,medium
+2026-12-07,2026-12-15,NEW,,University - Los Angeles CA (USA),,CA,high
+2026-12-07,2026-12-15,NEW,,Broadway Spanish - Los Angeles CA (USA),,CA,high
+2026-12-07,2026-12-15,NEW,,Coliseo Spanish - Los Angeles CA (USA),,CA,high
+2026-12-07,2026-12-15,NEW,,South - Los Angeles CA (USA),,CA,high
+2026-12-07,2026-12-15,NO_LONGER_OBSERVED,South Park Spanish - Los Angeles CA (USA),,CA,,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Bozeman - MT (USA),Bozeman - MT (USA),MT,MT,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Adams Park - Omaha NE (USA),Adams Park - Omaha NE (USA),NE,NE,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Wilmington Sign Language - Los Angeles CA (USA),Wilmington Sign Language - Los Angeles CA (USA),CA,CA,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,"Stittsville, Ottawa, ON","Stittsville, Ottawa, ON",,,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,South Haitian Creole - Reading PA (USA),South Haitian Creole - Reading PA (USA),PA,PA,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Ravenswood English - Chicago IL (USA),Ravenswood English - Chicago IL (USA),IL,IL,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,West - Hendersonville TN (USA),West - Hendersonville TN (USA),TN,TN,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Lincoln Park - Reading PA (USA),Lincoln Park - Reading PA (USA),PA,PA,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Main Spanish - Los Angeles CA (USA),Main Spanish - Los Angeles CA (USA),CA,CA,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Uptown Spanish - Chicago IL (USA),Uptown Spanish - Chicago IL (USA),IL,IL,medium
+2026-12-07,2026-12-15,POSSIBLE_RENAME,"L'Annonciation, QC","Nord, Rivière-Rouge, QC",,,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,English - Wendell ID (USA),English - Wendell ID (USA),ID,ID,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,"Maple Grove, Ottawa, ON","Maple Grove, Ottawa, ON",,,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,"Kanata Lakes, Ottawa, ON","Kanata Lakes, Ottawa, ON",,,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Korean - Torrance CA (USA),Korean - Torrance CA (USA),CA,CA,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Lakeside - Omaha NE (USA),Lakeside - Omaha NE (USA),NE,NE,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,North Spanish - Omaha NE (USA),North Spanish - Omaha NE (USA),IA,NE,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Spanish - Wendell ID (USA),Spanish - Wendell ID (USA),ID,ID,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Bridger Peaks Spanish - Bozeman MT (USA),Bridger Peaks Spanish - Bozeman MT (USA),MT,MT,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,East - Hendersonville TN (USA),East - Hendersonville TN (USA),TN,TN,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Pleasant Valley Spanish - Austin TX (USA),Pleasant Valley Spanish - Austin TX (USA),TX,TX,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,North Shore - Chicago IL (USA),North Shore - Chicago IL (USA),IL,IL,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Marinette - WI (USA),Marinette - WI (USA),WI,WI,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,South English - Reading PA (USA),South English - Reading PA (USA),PA,PA,medium
+2026-12-07,2026-12-15,POSSIBLE_MOVE,Oltorf Spanish - Austin TX (USA),Oltorf Spanish - Austin TX (USA),TX,TX,medium
